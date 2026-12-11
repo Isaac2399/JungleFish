@@ -29,6 +29,9 @@ dist-ssr
 firebase-debug.log*
 firebase-debug.log
 
+# Local notes, not part of the site.
+notes/
+
 # Env files
 .env
 .env.local
