@@ -4,6 +4,7 @@ import { Hero } from '../components/Hero';
 import { CurrentReality } from '../components/CurrentReality';
 import { StrongholdPartnership } from '../components/StrongholdPartnership';
 import { Roadmap } from '../components/Roadmap';
+import { Partners } from '../components/Partners';
 import { WalkthroughWidget } from '../components/WalkthroughWidget';
 import { Footer } from '../components/Footer';
 
@@ -17,6 +18,7 @@ export const LandingPage = () => {
         <CurrentReality />
         <StrongholdPartnership />
         <Roadmap />
+        <Partners />
       </main>
       <Footer />
       <WalkthroughWidget />

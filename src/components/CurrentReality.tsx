@@ -1,36 +1,37 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { useFirebaseAssets } from '../hooks/useFirebaseAssets';
 import { useLanguage } from '../context/LanguageContext';
 
 export const CurrentReality = () => {
-  const { assets } = useFirebaseAssets();
   const { t } = useLanguage();
   const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
   const cards = [
     { 
-      title: t.current_reality.jungle_fish.title, 
-      text: t.current_reality.jungle_fish.desc,
-      imageUrl: assets.partner_jungle_fish,
-      icon: '🏨'
+      title: t.current_reality.sky.title, 
+      text: t.current_reality.sky.desc,
+      imageUrl: '/river.png',
+      place: 'San Luis Morete',
+      icon: '01'
     },
     { 
-      title: t.current_reality.trapiche.title, 
-      text: t.current_reality.trapiche.desc,
-      imageUrl: assets.partner_trapiche,
-      icon: '☕'
+      title: t.current_reality.disc.title, 
+      text: t.current_reality.disc.desc,
+      imageUrl: '/ponds.png',
+      place: 'Pejiwalle',
+      icon: '02'
     },
     { 
-      title: t.current_reality.finca.title, 
-      text: t.current_reality.finca.desc,
-      imageUrl: assets.partner_finca,
-      icon: '🥬'
+      title: t.current_reality.stone.title, 
+      text: t.current_reality.stone.desc,
+      imageUrl: '/natural_pool.png',
+      place: 'Pérez Zeledón',
+      icon: '03'
     }
   ];
 
   return (
-    <section id="partners" className="py-32 bg-[#0A110D] relative transition-colors duration-500 overflow-hidden">
+    <section id="pilots" className="py-32 bg-[#0A110D] relative transition-colors duration-500 overflow-hidden">
       {/* Background Decorative Elements */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-40">
         <div className="absolute top-[10%] left-[-10%] w-[500px] h-[500px] bg-brand-green/20 rounded-full blur-[120px]"></div>
@@ -119,10 +120,11 @@ export const CurrentReality = () => {
                     whileInView={{ width: '40px' }}
                     className="h-1 bg-brand-accent mb-4 rounded-full"
                   ></motion.div>
+                  <p className="text-brand-accent text-xs font-bold tracking-widest uppercase mb-2">{card.place}</p>
                   <h3 className="text-2xl md:text-3xl text-white font-display font-bold mb-3 tracking-tight">
                     {card.title}
                   </h3>
-                  <p className="text-white/60 text-sm leading-relaxed mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 line-clamp-3">
+                  <p className="text-white/70 text-sm leading-relaxed mb-6 line-clamp-5">
                     {card.text}
                   </p>
                   

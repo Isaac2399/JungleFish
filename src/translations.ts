@@ -6,33 +6,38 @@ export const translations = {
       book_now: "Book Now",
     },
     hero: {
-      badge: "Paradise & Beyond",
-      unlock: "Unlock The",
-      authentic: "Authentic Costa Rica",
-      subtitle_1: "Your frictionless portal to local experiences and products, ",
-      powered_by: "powered by Stellar",
-      discover: "Discover Packages",
+      badge: "Costa Rica",
+      unlock: "Three pilots,",
+      authentic: "right now",
+      subtitle_1: "In Pérez Zeledón we are creating three pilots — Sky Camp, Disc Golf, and Adventure Stone Camp — ",
+      powered_by: "tokenized on Stellar",
+      discover: "See the pilots",
       how_it_works: "How It Works",
-      scroll: "Explore"
+      scroll: "The pilots"
     },
     current_reality: {
-      subtitle: "Curated Experiences",
-      title_1: "Our Partners",
-      title_2: "& Ecosystem",
-      description: "Uniting communities through blockchain technology to generate real human impact. We use the Stellar ecosystem to empower our partners, ensuring that technological progress always translates into social and environmental benefits.",
-      explore_btn: "Explore Experience",
-      jungle_fish: {
-        title: "Jungle Fish Sanctuary",
-        desc: "The heart of the ecosystem. A luxury eco-lodge in San Luis, Costa Rica, focused on relaxation, tilapia sanctuaries, premium hospitality, and sustainability."
+      subtitle: "Pérez Zeledón",
+      title_1: "Three pilots",
+      title_2: "in Costa Rica",
+      description: "Three different pilots are being created right now. Each one is a real property. The raise math comes later.",
+      explore_btn: "In progress",
+      sky: {
+        title: "Sky Camp",
+        desc: "A finca in San Luis Morete, Pérez Zeledón, owned by Carlet. The plan is to tokenize it on Stellar with a smart contract and raise a target amount. The math comes later."
       },
-      trapiche: {
-        title: "Heritage Sugar Mill",
-        desc: "Living cultural preservation. A traditional sugarcane and coffee production center where funds help maintain ancient operations intact."
+      disc: {
+        title: "Disc Golf",
+        desc: "A property in Pejiwalle, Pérez Zeledón, to be purchased through asset tokenization and opened as a disc golf playing zone."
       },
-      finca: {
-        title: "Karl's Organic Farm",
-        desc: "Organic regenerative agriculture supplying the ecosystem's food, proving that tourism and permaculture can be profitable and symbiotic."
+      stone: {
+        title: "Adventure Stone Camp",
+        desc: "Another property in the same pilot set. The math for this one comes later too."
       }
+    },
+    partners: {
+      subtitle: "Partners",
+      title: "Colombia",
+      sentence: "Construimos sueños."
     },
     roadmap: {
       trust_subtitle: "Trust & Transparency",
@@ -40,19 +45,19 @@ export const translations = {
       trust_title_2: "Backed Assets",
       trust_desc: "Every package is backed by tangible assets and revenue streams from our local partners. Paradise & Beyond transforms land and tradition into secure digital value.",
       whitepaper_btn: "Read our Whitepaper",
-      perk_1_title: "Premium Cabins",
-      perk_1_desc: "Luxury lodging infrastructure at Jungle Fish Sanctuary.",
-      perk_2_title: "Culture & Coffee",
-      perk_2_desc: "Preserving tradition and milling at Trapiche de Pemo.",
-      perk_3_title: "Sustainability",
-      perk_3_desc: "Regenerative organic agriculture at Karl's Farm.",
+      perk_1_title: "Sky Camp",
+      perk_1_desc: "Carlet's finca in San Luis Morete, to be tokenized on Stellar.",
+      perk_2_title: "Disc Golf",
+      perk_2_desc: "A playing zone in Pejiwalle, bought through asset tokenization.",
+      perk_3_title: "Adventure Stone Camp",
+      perk_3_desc: "A third property. The numbers come later.",
       timeline_title: "Timeline to Expansion",
       phase_1: "Phase 1 - Q2 2026",
       phase_1_title: "Paradise & Beyond Launch",
       phase_1_desc: "Integration of founding partners and opening of the ecosystem portal on Stellar network.",
       phase_2: "Phase 2 - Q3 2026",
       phase_2_title: "Infrastructure Expansion",
-      phase_2_desc: "Upgrades at Jungle Fish, automation at Trapiche de Pemo, and new systems at Karl's Farm.",
+      phase_2_desc: "Smart contracts for Sky Camp, Disc Golf, and Adventure Stone Camp. The raise math comes later.",
       phase_3: "Phase 3 - Q4 2026",
       phase_3_title: "Global Ecosystem",
       phase_3_desc: "Full opening of redemptions and onboarding of new local partners into the network.",
@@ -136,33 +141,38 @@ export const translations = {
       book_now: "Reservar",
     },
     hero: {
-      badge: "Paradise & Beyond",
-      unlock: "Descubre La",
-      authentic: "Auténtica Costa Rica",
-      subtitle_1: "Tu portal sin fricciones hacia experiencias y productos locales, ",
-      powered_by: "potenciado por Stellar",
-      discover: "Ver Paquetes Locales",
+      badge: "Costa Rica",
+      unlock: "Tres pilotos,",
+      authentic: "en este momento",
+      subtitle_1: "En Pérez Zeledón estamos creando tres pilotos — Sky Camp, Disc Golf y Adventure Stone Camp — ",
+      powered_by: "tokenizados en Stellar",
+      discover: "Ver los pilotos",
       how_it_works: "Cómo Funciona",
-      scroll: "Explorar"
+      scroll: "Los pilotos"
     },
     current_reality: {
-      subtitle: "Experiencias Curadas",
-      title_1: "Nuestros Aliados",
-      title_2: "& Ecosistema",
-      description: "Uniendo comunidades mediante tecnología blockchain para generar un impacto humano real. Utilizamos el ecosistema Stellar para empoderar a nuestros socios, garantizando que el progreso tecnológico se traduzca siempre en beneficio social y ambiental.",
-      explore_btn: "Explorar Experiencia",
-      jungle_fish: {
-        title: "Jungle Fish Sanctuary",
-        desc: "El corazón del ecosistema. Un eco-lodge de lujo en San Luis, enfocado en el descanso, santuarios de tilapia, hospitalidad premium y sustentabilidad."
+      subtitle: "Pérez Zeledón",
+      title_1: "Tres pilotos",
+      title_2: "en Costa Rica",
+      description: "Tres pilotos distintos se están creando ahora. Cada uno es un terreno real. La matemática de la recaudación viene después.",
+      explore_btn: "En curso",
+      sky: {
+        title: "Sky Camp",
+        desc: "Una finca en San Luis Morete, Pérez Zeledón, de Carlet. El plan es tokenizarla en Stellar con un contrato inteligente y levantar un monto objetivo. La matemática viene después."
       },
-      trapiche: {
-        title: "Trapiche de Pemo",
-        desc: "Preservación cultural viva. Un centro de producción tradicional de caña de azúcar y café donde los fondos ayudan a mantener operaciones milenarias intactas."
+      disc: {
+        title: "Disc Golf",
+        desc: "Una propiedad en Pejiwalle, Pérez Zeledón, que se comprará con tokenización de activos para abrirla como zona de juego de disc golf."
       },
-      finca: {
-        title: "Finca de Karl",
-        desc: "Agricultura regenerativa orgánica que suple los alimentos del ecosistema, demostrando que el turismo y la permacultura pueden ser rentables y simbióticos."
+      stone: {
+        title: "Adventure Stone Camp",
+        desc: "Otra propiedad del mismo conjunto de pilotos. La matemática de esta también viene después."
       }
+    },
+    partners: {
+      subtitle: "Socios",
+      title: "Colombia",
+      sentence: "Construimos sueños."
     },
     roadmap: {
       trust_subtitle: "Confianza y Transparencia",
@@ -170,19 +180,19 @@ export const translations = {
       trust_title_2: "Activos Reales",
       trust_desc: "Cada paquete está respaldado por activos tangibles y flujos de ingresos de nuestros socios locales. Paradise & Beyond transforma la tierra y la tradición en valor digital seguro.",
       whitepaper_btn: "Leer nuestro Whitepaper",
-      perk_1_title: "Cabañas Premium",
-      perk_1_desc: "Infraestructura de hospedaje de lujo en Jungle Fish Sanctuary.",
-      perk_2_title: "Cultura y Café",
-      perk_2_desc: "Preservación de la tradición y molienda en el Trapiche de Pemo.",
-      perk_3_title: "Sustentabilidad",
-      perk_3_desc: "Agricultura orgánica regenerativa en la Finca de Karl.",
+      perk_1_title: "Sky Camp",
+      perk_1_desc: "La finca de Carlet en San Luis Morete, para tokenizarla en Stellar.",
+      perk_2_title: "Disc Golf",
+      perk_2_desc: "Una zona de juego en Pejiwalle, comprada con tokenización de activos.",
+      perk_3_title: "Adventure Stone Camp",
+      perk_3_desc: "Una tercera propiedad. Los números vienen después.",
       timeline_title: "Cronograma de Expansión",
       phase_1: "Fase 1 - Q2 2026",
       phase_1_title: "Lanzamiento de Paradise & Beyond",
       phase_1_desc: "Integración de socios fundadores y apertura del portal del ecosistema en la red Stellar.",
       phase_2: "Fase 2 - Q3 2026",
       phase_2_title: "Expansión de Infraestructura",
-      phase_2_desc: "Mejoras en Jungle Fish, automatización en Trapiche de Pemo y nuevos sistemas en la Finca de Karl.",
+      phase_2_desc: "Contratos para Sky Camp, Disc Golf y Adventure Stone Camp. La matemática de la recaudación viene después.",
       phase_3: "Fase 3 - Q4 2026",
       phase_3_title: "Ecosistema Global",
       phase_3_desc: "Apertura total de canjes e integración de nuevos socios locales a la red.",
