@@ -25,6 +25,23 @@ export const Partners = () => {
         <p className="text-white/60 text-base md:text-lg leading-relaxed">
           {t.partners.note}
         </p>
+        <p className="text-white/60 text-base md:text-lg leading-relaxed mt-6">
+          {t.partners.stake}
+        </p>
+        <p className="text-brand-accent text-xs font-bold uppercase tracking-[0.25em] mt-10 mb-4">
+          {t.partners.exits_label}
+        </p>
+        <ul className="text-left space-y-3 max-w-xl mx-auto">
+          {t.partners.exits.map((exit) => (
+            <li key={exit} className="text-white/70 text-sm leading-relaxed flex gap-3">
+              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-accent" />
+              <span>{exit}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="text-white/50 text-base leading-relaxed mt-8">
+          {t.partners.closer}
+        </p>
       </motion.div>
     </section>
   );

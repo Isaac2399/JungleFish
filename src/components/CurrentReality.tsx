@@ -8,21 +8,24 @@ export const CurrentReality = () => {
 
   const cards = [
     { 
-      title: t.current_reality.sky.title, 
+      title: t.current_reality.sky.title,
+      track: t.current_reality.sky.track,
       text: t.current_reality.sky.desc,
       imageUrl: '/river.png',
       place: 'San Luis Morete',
       icon: '01'
     },
     { 
-      title: t.current_reality.disc.title, 
+      title: t.current_reality.disc.title,
+      track: t.current_reality.disc.track,
       text: t.current_reality.disc.desc,
       imageUrl: '/ponds.png',
       place: 'Pejiwalle',
       icon: '02'
     },
     { 
-      title: t.current_reality.stone.title, 
+      title: t.current_reality.stone.title,
+      track: t.current_reality.stone.track,
       text: t.current_reality.stone.desc,
       imageUrl: '/natural_pool.png',
       place: 'Pérez Zeledón',
@@ -84,7 +87,7 @@ export const CurrentReality = () => {
                 whileHover={{ y: -15, scale: 1.02 }}
                 onMouseEnter={() => { setHoveredCard(i); }}
                 onClick={() => {}}
-                className="relative overflow-hidden rounded-[2.5rem] border border-white/10 transition-all duration-500 cursor-pointer flex flex-col justify-end h-[450px] md:h-[550px] group shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                className="relative overflow-hidden rounded-[2.5rem] border border-white/10 transition-all duration-500 cursor-pointer flex flex-col justify-end min-h-[520px] md:min-h-[640px] group shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
               >
                 {/* Background Image with Parallax-like scale */}
                 <motion.div 
@@ -121,10 +124,13 @@ export const CurrentReality = () => {
                     className="h-1 bg-brand-accent mb-4 rounded-full"
                   ></motion.div>
                   <p className="text-brand-accent text-xs font-bold tracking-widest uppercase mb-2">{card.place}</p>
+                  <p className="inline-block text-[10px] font-bold uppercase tracking-widest text-white/90 border border-white/20 rounded-full px-3 py-1 mb-3">
+                    {card.track}
+                  </p>
                   <h3 className="text-2xl md:text-3xl text-white font-display font-bold mb-3 tracking-tight">
                     {card.title}
                   </h3>
-                  <p className="text-white/70 text-sm leading-relaxed mb-6 line-clamp-5">
+                  <p className="text-white/70 text-sm leading-relaxed mb-6">
                     {card.text}
                   </p>
                   

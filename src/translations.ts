@@ -7,10 +7,10 @@ export const translations = {
     },
     hero: {
       badge: "Costa Rica",
-      unlock: "Three pilots,",
-      authentic: "right now",
-      subtitle_1: "In Pérez Zeledón we are creating three pilots — Sky Camp, Disc Golf, and Adventure Stone Camp — ",
-      powered_by: "tokenized on Stellar",
+      unlock: "Paradise",
+      authentic: "and Beyond",
+      subtitle_1: "In Pérez Zeledón, Sky Camp already has title and a revenue token. Disc Golf and Adventure Stone Camp are ",
+      powered_by: "conditional purchases",
       discover: "See the pilots",
       how_it_works: "How It Works",
       scroll: "The pilots"
@@ -19,42 +19,55 @@ export const translations = {
       subtitle: "Pérez Zeledón",
       title_1: "Three pilots",
       title_2: "in Costa Rica",
-      description: "Three different pilots are being created right now. Each one is a real property. The raise math comes later.",
+      description: "They are not the same deal. Sky Camp, Carl Nielsen's, already has clear title, and a Stellar token shares the future revenue. Disc Golf in Pejiwalle and Adventure Stone Camp are conditional purchases: USDC is held as security, there is no token, and a third party holds the title until March 1.",
       explore_btn: "In progress",
       sky: {
         title: "Sky Camp",
-        desc: "A titled finca in San Luis Morete, Pérez Zeledón, owned by Carlet. Phase 1 puts the title in an irrevocable fideicomiso, then opens a USDC escrow on Soroban. No token yet. The raise math comes later."
+        track: "Clear title · revenue token",
+        desc: "Carl Nielsen already holds clear title in San Luis Morete. The camp is 10 to 12 cabins, a pool, a language-school area, and parking. A token called Sky Camp, on Stellar, makes holders part-owners of that future revenue."
       },
       disc: {
         title: "Disc Golf",
-        desc: "A property in Pejiwalle, Pérez Zeledón, to be bought with the same escrow and opened as a disc golf playing zone. The math comes later."
+        track: "Conditional purchase · no token",
+        desc: "Pejiwalle. The land is not paid yet. A notary or lawyer holds the title. A Soroban contract holds USDC as security, and there is no token. On March 1, if the funds suffice, the seller is paid and the title transfers. If not, the title returns to the seller. Partial payments can be negotiated. The plan is 4 or 5 cabins and an open center with a restaurant and a bar."
       },
       stone: {
         title: "Adventure Stone Camp",
-        desc: "Another property in the same pilot set. The math for this one comes later too."
+        track: "Conditional purchase · no token",
+        desc: "Jesús. The property is not fully paid. Same path as Disc Golf: from day one a notary, a title company, or a lawyer holds the title. USDC sits in the Soroban contract as security, with no token. On March 1 the title transfers if the funds suffice, and otherwise it returns to the seller. Partial payments can be negotiated."
       }
     },
     partners: {
       subtitle: "Partners",
       title: "Colombia",
       sentence: "Construimos sueños.",
-      note: "The same USDC escrow, wrapped in a fiducia mercantil. Construimos Sueños is the local door in El Valle: families, notaries, and the agrarian process. The landowner keeps control. Once title exists, the investor's claim has three exits: subdivide, borrow against the new title, or sell a part."
+      note: "The same USDC escrow, inside a fiducia mercantil. Construimos Sueños is the company on the ground. The lawyer has already been speaking with families in El Valle.",
+      stake: "Much of rural Colombia sits outside the registry. Those families cannot sell, borrow, or subdivide. The escrow funds that formalization. The landowner keeps control. If a dispute appears, the contract freezes and a local agrarian or civil process decides.",
+      exits_label: "Once title exists, three exits",
+      exits: [
+        "Subdivide, and deed a fraction to the investors.",
+        "Borrow against the new title, and repay them from the loan.",
+        "Sell a part, and distribute the proceeds."
+      ],
+      closer: "Costa Rica proves the mechanism: Sky Camp already has title, and Disc Golf and Adventure Stone Camp are the two purchases. Colombia is where that lock is heaviest. Formalizing the land does not create the value. It unlocks it."
     },
     toolkit: {
-      subtitle: "Phase 1",
-      title_1: "Escrow,",
+      subtitle: "Pilots 2 and 3",
+      title_1: "Purchase,",
       title_2: "not a token",
-      lead: "A conditional purchase on Stellar. Land goes into a local trust. USDC is collected against a hard deadline. The purchase closes, or every dollar returns. No token is sold in phase 1.",
-      law: "For SUGEVAL this is a supervised experiment inside the tokenization proof of concept, not a public offering under Law 7732. If the work looks like a virtual-asset business, Law 10961 (in force 19 September 2026) asks for preventive registration with SUGEF. That registration is not an operating license.",
+      lead: "This escrow is only for Disc Golf and Adventure Stone Camp. A notary or lawyer holds the title. USDC sits in a Soroban contract until March 1. If the funds suffice, the seller is paid and the title transfers. If not, the title returns to the seller. No token. Sky Camp is the other path: Carl Nielsen already has title, and that pilot uses a revenue token.",
+      law: "For SUGEVAL this is a supervised experiment inside the tokenization proof of concept, not a public offering under Law 7732. The automatic refund limits exposure to March 1. It does not replace that review. If the work looks like a virtual-asset business, Law 10961 (in force 19 September 2026) asks for preventive registration with SUGEF. That registration is not an operating license.",
       asset_label: "Costa Rica",
-      asset_title: "Fideicomiso",
-      asset_desc: "Title enters an irrevocable trust under the Commercial Code, held by a notary. Morete, already titled, is the first parcel used to prove the rails. The contract opens only after the title is in the trust.",
+      asset_title: "Third-party title",
+      asset_desc: "From day one the title sits with a notary, a title company, or a lawyer, not with the buyer. It moves only when the Soroban contract ends and the USDC is enough. Partial payments can be negotiated on both properties.",
       pieces_label: "The money rules",
       pieces: [
-        "Investors send USDC. A hard deadline, on the order of four months.",
-        "Target hit: funds go to the seller under the trust terms.",
-        "Deadline missed: every USDC returns on its own. Nobody decides.",
-        "A dispute freezes the contract. Local courts decide the land. The chain only moves the money."
+        "The contract holds USDC as security. There is no token in the purchase.",
+        "Deadline: March 1. Partial payments can be negotiated.",
+        "Enough funds: the seller is paid and the title transfers. Holders can then vote on building, or on a token. That vote is not part of the purchase.",
+        "Not enough: the contract ends and the title returns to the seller.",
+        "The floor is the land, already with the notary. The worst case is the USDC comes back.",
+        "A dispute freezes the contract. A local court decides the land. The chain only moves the money."
       ],
       grants_label: "Capital",
       scf_name: "Stellar Community Fund",
@@ -72,7 +85,7 @@ export const translations = {
         { when: "MVP, then testnet", what: "20% for the MVP. 30% when the escrow is on testnet, mapped to the notary steps." },
         { when: "Mainnet", what: "40% when the pilot is ready for mainnet and a regulator can watch it." }
       ],
-      who: "The same Soroban contract travels. Costa Rica is the supervised path. Colombia, further down, is where the same rails meet many more families."
+      who: "Sky Camp does not use this escrow. Carl Nielsen already holds title, so that pilot is a revenue token now. Disc Golf and Adventure Stone Camp each run their own purchase. Colombia, further down, uses the same money rules where most of the land has no title."
     },
     roadmap: {
       trust_subtitle: "Trust & Transparency",
@@ -81,18 +94,18 @@ export const translations = {
       trust_desc: "Every package is backed by tangible assets and revenue streams from our local partners. Paradise & Beyond transforms land and tradition into secure digital value.",
       whitepaper_btn: "Read our Whitepaper",
       perk_1_title: "Sky Camp",
-      perk_1_desc: "Carlet's titled finca in San Luis Morete. Trust first, then a USDC escrow.",
+      perk_1_desc: "Carl Nielsen already holds title. A Stellar token shares the future revenue.",
       perk_2_title: "Disc Golf",
-      perk_2_desc: "A playing zone in Pejiwalle, bought with the same escrow.",
+      perk_2_desc: "Pejiwalle. USDC as security, no token, title with a notary until March 1.",
       perk_3_title: "Adventure Stone Camp",
-      perk_3_desc: "A third property. The numbers come later.",
+      perk_3_desc: "Jesús. Same conditional purchase as Disc Golf. Partial payments can be negotiated.",
       timeline_title: "Timeline to Expansion",
       phase_1: "Phase 1 - Q2 2026",
       phase_1_title: "Paradise & Beyond Launch",
       phase_1_desc: "Integration of founding partners and opening of the ecosystem portal on Stellar network.",
       phase_2: "Phase 2 - Q3 2026",
       phase_2_title: "Infrastructure Expansion",
-      phase_2_desc: "Smart contracts for Sky Camp, Disc Golf, and Adventure Stone Camp. The raise math comes later.",
+      phase_2_desc: "Sky Camp's revenue token, and the March 1 escrow for Disc Golf and Adventure Stone Camp.",
       phase_3: "Phase 3 - Q4 2026",
       phase_3_title: "Global Ecosystem",
       phase_3_desc: "Full opening of redemptions and onboarding of new local partners into the network.",
@@ -177,10 +190,10 @@ export const translations = {
     },
     hero: {
       badge: "Costa Rica",
-      unlock: "Tres pilotos,",
-      authentic: "en este momento",
-      subtitle_1: "En Pérez Zeledón estamos creando tres pilotos — Sky Camp, Disc Golf y Adventure Stone Camp — ",
-      powered_by: "tokenizados en Stellar",
+      unlock: "Paradise",
+      authentic: "and Beyond",
+      subtitle_1: "En Pérez Zeledón, Sky Camp ya tiene título y un token sobre los ingresos. Disc Golf y Adventure Stone Camp son ",
+      powered_by: "compras condicionales",
       discover: "Ver los pilotos",
       how_it_works: "Cómo Funciona",
       scroll: "Los pilotos"
@@ -189,42 +202,55 @@ export const translations = {
       subtitle: "Pérez Zeledón",
       title_1: "Tres pilotos",
       title_2: "en Costa Rica",
-      description: "Tres pilotos distintos se están creando ahora. Cada uno es un terreno real. La matemática de la recaudación viene después.",
+      description: "No son el mismo trato. Sky Camp, de Carl Nielsen, ya tiene título claro, y un token en Stellar reparte los ingresos futuros. Disc Golf en Pejiwalle y Adventure Stone Camp son compras condicionales: el USDC queda como garantía, no hay token, y un tercero tiene el título hasta el 1 de marzo.",
       explore_btn: "En curso",
       sky: {
         title: "Sky Camp",
-        desc: "Una finca titulada en San Luis Morete, Pérez Zeledón, de Carlet. La fase 1 mete el título en un fideicomiso irrevocable y abre un depósito de USDC en Soroban. Todavía no hay token. La matemática viene después."
+        track: "Título claro · token de ingresos",
+        desc: "Carl Nielsen ya tiene el título claro en San Luis Morete. El campamento es de 10 a 12 cabañas, una piscina, un área de escuela de idiomas y parqueo. Un token llamado Sky Camp, en Stellar, hace a quienes lo tienen copropietarios de esos ingresos futuros."
       },
       disc: {
         title: "Disc Golf",
-        desc: "Una propiedad en Pejiwalle, Pérez Zeledón, que se comprará con el mismo depósito y se abrirá como zona de disc golf. La matemática viene después."
+        track: "Compra condicional · sin token",
+        desc: "Pejiwalle. La tierra todavía no está pagada. Un notario o un abogado tiene el título. Un contrato en Soroban guarda USDC como garantía, y no hay token. El 1 de marzo, si alcanza el dinero, se paga al vendedor y el título se traspasa. Si no, el título vuelve al vendedor. Se pueden negociar pagos parciales. El plan es de 4 o 5 cabañas y un centro abierto con restaurante y bar."
       },
       stone: {
         title: "Adventure Stone Camp",
-        desc: "Otra propiedad del mismo conjunto de pilotos. La matemática de esta también viene después."
+        track: "Compra condicional · sin token",
+        desc: "Jesús. La propiedad no está pagada del todo. El mismo camino que Disc Golf: desde el primer día un notario, una empresa de títulos o un abogado tiene el título. El USDC queda en el contrato de Soroban como garantía, sin token. El 1 de marzo el título se traspasa si alcanza el dinero, y si no, vuelve al vendedor. Se pueden negociar pagos parciales."
       }
     },
     partners: {
       subtitle: "Socios",
       title: "Colombia",
       sentence: "Construimos sueños.",
-      note: "El mismo depósito en USDC, envuelto en una fiducia mercantil. Construimos Sueños es la puerta local en El Valle: familias, notarios y el proceso agrario. El dueño de la tierra conserva el control. Cuando existe título, el reclamo del inversionista tiene tres salidas: subdividir, prestar contra el título nuevo, o vender una parte."
+      note: "El mismo depósito en USDC, dentro de una fiducia mercantil. Construimos Sueños es la empresa en el terreno. El abogado ya ha estado hablando con familias en El Valle.",
+      stake: "Gran parte del campo en Colombia está fuera del registro. Esas familias no pueden vender, pedir prestado ni subdividir. El depósito financia esa formalización. El dueño conserva el control. Si aparece una disputa, el contrato se congela y decide un proceso agrario o civil local.",
+      exits_label: "Cuando hay título, tres salidas",
+      exits: [
+        "Subdividir, y escriturar una fracción a los inversionistas.",
+        "Prestar contra el título nuevo, y pagarles con ese préstamo.",
+        "Vender una parte, y repartir lo que entre."
+      ],
+      closer: "Costa Rica prueba el mecanismo: Sky Camp ya tiene título, y Disc Golf y Adventure Stone Camp son las dos compras. Colombia es donde ese candado pesa más. Formalizar la tierra no crea el valor. Lo abre."
     },
     toolkit: {
-      subtitle: "Fase 1",
-      title_1: "Fideicomiso,",
+      subtitle: "Pilotos 2 y 3",
+      title_1: "Compra,",
       title_2: "no un token",
-      lead: "Una compra condicional en Stellar. La tierra entra a un fideicomiso local. Se junta USDC contra una fecha límite. La compra cierra, o cada dólar regresa. En la fase 1 no se vende un token.",
-      law: "Ante SUGEVAL esto es un experimento supervisado dentro de su prueba de tokenización, no una oferta pública bajo la Ley 7732. Si el trabajo parece un negocio de activos virtuales, la Ley 10961 (vigente desde el 19 de septiembre de 2026) pide un registro preventivo ante SUGEF. Ese registro no es una licencia para operar.",
+      lead: "Este depósito es solo para Disc Golf y Adventure Stone Camp. Un notario o un abogado tiene el título. El USDC queda en un contrato de Soroban hasta el 1 de marzo. Si alcanza, se paga al vendedor y el título se traspasa. Si no, el título vuelve al vendedor. No hay token. Sky Camp es el otro camino: Carl Nielsen ya tiene el título, y ese piloto usa un token de ingresos.",
+      law: "Ante SUGEVAL esto es un experimento supervisado dentro de su prueba de tokenización, no una oferta pública bajo la Ley 7732. El reembolso automático limita la exposición al 1 de marzo. No reemplaza esa revisión. Si el trabajo parece un negocio de activos virtuales, la Ley 10961 (vigente desde el 19 de septiembre de 2026) pide un registro preventivo ante SUGEF. Ese registro no es una licencia para operar.",
       asset_label: "Costa Rica",
-      asset_title: "Fideicomiso",
-      asset_desc: "El título entra a un fideicomiso irrevocable del Código de Comercio, a cargo de un notario. Morete, que ya tiene título, es la primera parcela para probar los rieles. El contrato se abre solo cuando el título ya está en el fideicomiso.",
+      asset_title: "Título en tercero",
+      asset_desc: "Desde el primer día el título está con un notario, una empresa de títulos o un abogado, no con el comprador. Solo se mueve cuando termina el contrato de Soroban y el USDC alcanza. En las dos propiedades se pueden negociar pagos parciales.",
       pieces_label: "Las reglas del dinero",
       pieces: [
-        "Los inversionistas envían USDC. Hay una fecha límite, del orden de cuatro meses.",
-        "Si se llega a la meta, los fondos van al vendedor según el fideicomiso.",
-        "Si se vence el plazo, cada USDC regresa solo. Nadie decide.",
-        "Una disputa congela el contrato. Los tribunales locales deciden la tierra. La cadena solo mueve el dinero."
+        "El contrato guarda USDC como garantía. En la compra no hay token.",
+        "Fecha límite: 1 de marzo. Se pueden negociar pagos parciales.",
+        "Si alcanza: se paga al vendedor y el título se traspasa. Después pueden votar si construyen, o si lanzan un token. Ese voto no es parte de la compra.",
+        "Si no alcanza: el contrato termina y el título vuelve al vendedor.",
+        "El piso es la tierra, que ya está con el notario. Lo peor es que el USDC regresa.",
+        "Una disputa congela el contrato. Un tribunal local decide la tierra. La cadena solo mueve el dinero."
       ],
       grants_label: "Capital",
       scf_name: "Stellar Community Fund",
@@ -242,7 +268,7 @@ export const translations = {
         { when: "MVP y testnet", what: "20% por el MVP. 30% cuando el depósito está en testnet, mapeado a los pasos del notario." },
         { when: "Mainnet", what: "40% cuando el piloto está listo para mainnet y un regulador puede observarlo." }
       ],
-      who: "El mismo contrato de Soroban viaja. Costa Rica es el camino supervisado. Colombia, más abajo, es donde los mismos rieles encuentran a muchas más familias."
+      who: "Sky Camp no usa este depósito. Carl Nielsen ya tiene el título, así que ese piloto es un token de ingresos ahora. Disc Golf y Adventure Stone Camp hacen cada uno su propia compra. Colombia, más abajo, usa las mismas reglas del dinero donde la mayor parte de la tierra no tiene título."
     },
     roadmap: {
       trust_subtitle: "Confianza y Transparencia",
@@ -251,18 +277,18 @@ export const translations = {
       trust_desc: "Cada paquete está respaldado por activos tangibles y flujos de ingresos de nuestros socios locales. Paradise & Beyond transforma la tierra y la tradición en valor digital seguro.",
       whitepaper_btn: "Leer nuestro Whitepaper",
       perk_1_title: "Sky Camp",
-      perk_1_desc: "La finca titulada de Carlet en San Luis Morete. Primero el fideicomiso, luego el depósito en USDC.",
+      perk_1_desc: "Carl Nielsen ya tiene el título. Un token en Stellar reparte los ingresos futuros.",
       perk_2_title: "Disc Golf",
-      perk_2_desc: "Una zona de juego en Pejiwalle, comprada con el mismo depósito.",
+      perk_2_desc: "Pejiwalle. USDC como garantía, sin token, título con un notario hasta el 1 de marzo.",
       perk_3_title: "Adventure Stone Camp",
-      perk_3_desc: "Una tercera propiedad. Los números vienen después.",
+      perk_3_desc: "Jesús. La misma compra condicional que Disc Golf. Se pueden negociar pagos parciales.",
       timeline_title: "Cronograma de Expansión",
       phase_1: "Fase 1 - Q2 2026",
       phase_1_title: "Lanzamiento de Paradise & Beyond",
       phase_1_desc: "Integración de socios fundadores y apertura del portal del ecosistema en la red Stellar.",
       phase_2: "Fase 2 - Q3 2026",
       phase_2_title: "Expansión de Infraestructura",
-      phase_2_desc: "Contratos para Sky Camp, Disc Golf y Adventure Stone Camp. La matemática de la recaudación viene después.",
+      phase_2_desc: "El token de ingresos de Sky Camp, y el depósito del 1 de marzo para Disc Golf y Adventure Stone Camp.",
       phase_3: "Fase 3 - Q4 2026",
       phase_3_title: "Ecosistema Global",
       phase_3_desc: "Apertura total de canjes e integración de nuevos socios locales a la red.",
