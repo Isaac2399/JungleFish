@@ -113,7 +113,7 @@ export const Hero: React.FC = () => {
             transition={{ duration: 1, delay: 0.9, ease: [0.16, 1, 0.3, 1] }}
             className="text-lg md:text-2xl text-white/70 font-light mb-14 max-w-3xl leading-relaxed"
           >
-            {t.hero.subtitle_1} <strong className="font-medium text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">{t.hero.powered_by}</strong>.
+            {t.hero.subtitle_1}{t.hero.powered_by ? <> <strong className="font-medium text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">{t.hero.powered_by}</strong>.</> : null}
           </motion.p>
 
           {/* Elegant Action Buttons */}
