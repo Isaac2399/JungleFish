@@ -23,11 +23,11 @@ export const translations = {
       explore_btn: "In progress",
       sky: {
         title: "Sky Camp",
-        desc: "A finca in San Luis Morete, Pérez Zeledón, owned by Carlet. The plan is to tokenize it on Stellar with a smart contract and raise a target amount. The math comes later."
+        desc: "A titled finca in San Luis Morete, Pérez Zeledón, owned by Carlet. Phase 1 puts the title in an irrevocable fideicomiso, then opens a USDC escrow on Soroban. No token yet. The raise math comes later."
       },
       disc: {
         title: "Disc Golf",
-        desc: "A property in Pejiwalle, Pérez Zeledón, to be purchased through asset tokenization and opened as a disc golf playing zone."
+        desc: "A property in Pejiwalle, Pérez Zeledón, to be bought with the same escrow and opened as a disc golf playing zone. The math comes later."
       },
       stone: {
         title: "Adventure Stone Camp",
@@ -37,40 +37,42 @@ export const translations = {
     partners: {
       subtitle: "Partners",
       title: "Colombia",
-      sentence: "Construimos sueños."
+      sentence: "Construimos sueños.",
+      note: "The same USDC escrow, wrapped in a fiducia mercantil. Construimos Sueños is the local door in El Valle: families, notaries, and the agrarian process. The landowner keeps control. Once title exists, the investor's claim has three exits: subdivide, borrow against the new title, or sell a part."
     },
     toolkit: {
-      subtitle: "Open source",
-      title_1: "Tico RWA",
-      title_2: "for Costa Rica",
-      lead: "An open Soroban toolkit so a Costa Rican business can tokenize a real asset with the regulator's rules written into the code. The first test is a supervised pilot proposed to SUGEVAL.",
-      law: "Law 10961 already asks crypto service providers to register with SUGEF. Tokenizing land still has no framework. This pilot is that path.",
-      asset_label: "First asset",
-      asset_title: "Lazy River",
-      asset_desc: "About 53 hectares on the Río Sierpe, plus a ridge farm: solar, ecotourism, agriculture, and a permanently protected forest.",
-      pieces_label: "In the toolkit",
+      subtitle: "Phase 1",
+      title_1: "Escrow,",
+      title_2: "not a token",
+      lead: "A conditional purchase on Stellar. Land goes into a local trust. USDC is collected against a hard deadline. The purchase closes, or every dollar returns. No token is sold in phase 1.",
+      law: "For SUGEVAL this is a supervised experiment inside the tokenization proof of concept, not a public offering under Law 7732. If the work looks like a virtual-asset business, Law 10961 (in force 19 September 2026) asks for preventive registration with SUGEF. That registration is not an operating license.",
+      asset_label: "Costa Rica",
+      asset_title: "Fideicomiso",
+      asset_desc: "Title enters an irrevocable trust under the Commercial Code, held by a notary. Morete, already titled, is the first parcel used to prove the rails. The contract opens only after the title is in the trust.",
+      pieces_label: "The money rules",
       pieces: [
-        "A compliant token: KYC list, investor caps, founder lock-ups, freeze and clawback.",
-        "A SEP-8 server that checks every transfer against those rules.",
-        "Quarterly profit payouts, plus read-only views for investors and for SUGEVAL.",
-        "The land title and the conservation easement, fingerprinted on Stellar."
+        "Investors send USDC. A hard deadline, on the order of four months.",
+        "Target hit: funds go to the seller under the trust terms.",
+        "Deadline missed: every USDC returns on its own. Nobody decides.",
+        "A dispute freezes the contract. Local courts decide the land. The chain only moves the money."
       ],
-      grants_label: "Asked for, not yet awarded",
+      grants_label: "Capital",
       scf_name: "Stellar Community Fund",
-      scf_amount: "US$120,000",
+      scf_amount: "Up to US$150,000",
       scf_unit: "in XLM",
-      scf_note: "Contracts, an independent audit, both dashboards, legal work with SUGEVAL, and the playbook in Spanish and English.",
+      scf_note: "Build Award in four tranches: 10% on acceptance, 20% on the MVP, 30% on testnet, 40% on mainnet. Round 46 closed in November 2026. The next round is the one to enter. The money builds the Soroban escrow, the notary handoff, and the investor view.",
       sh_name: "Stronghold",
-      sh_amount: "US$50,000",
-      sh_unit: "in SHx",
-      sh_note: "Payment tracking for bookings, harvests and suppliers, quarterly payouts, and a look at a bridge to SINPE Móvil.",
-      time_label: "Six months",
+      sh_amount: "Partner",
+      sh_unit: "not a grant",
+      sh_note: "Stronghold is not running a grant like the Community Fund. The conversation is payments and compliance rails, once the escrow is the product.",
+      time_label: "How a round pays",
       steps: [
-        { when: "Months 1–2", what: "Token and SEP-8 server on testnet. Pilot proposal filed with SUGEVAL." },
-        { when: "Months 3–4", what: "Distribution contract, dashboards, and an independent audit." },
-        { when: "Months 5–6", what: "Open-source release. Mainnet only after SUGEVAL approves." }
+        { when: "Interest", what: "A form at the Community Fund. An invitation follows, into a specific round." },
+        { when: "Acceptance", what: "10% when the award is accepted." },
+        { when: "MVP, then testnet", what: "20% for the MVP. 30% when the escrow is on testnet, mapped to the notary steps." },
+        { when: "Mainnet", what: "40% when the pilot is ready for mainnet and a regulator can watch it." }
       ],
-      who: "Karl Nielsen leads from the Southern Zone. Isaac builds on Stellar. Lic. Henry advises, with a securities specialist still to confirm."
+      who: "The same Soroban contract travels. Costa Rica is the supervised path. Colombia, further down, is where the same rails meet many more families."
     },
     roadmap: {
       trust_subtitle: "Trust & Transparency",
@@ -79,9 +81,9 @@ export const translations = {
       trust_desc: "Every package is backed by tangible assets and revenue streams from our local partners. Paradise & Beyond transforms land and tradition into secure digital value.",
       whitepaper_btn: "Read our Whitepaper",
       perk_1_title: "Sky Camp",
-      perk_1_desc: "Carlet's finca in San Luis Morete, to be tokenized on Stellar.",
+      perk_1_desc: "Carlet's titled finca in San Luis Morete. Trust first, then a USDC escrow.",
       perk_2_title: "Disc Golf",
-      perk_2_desc: "A playing zone in Pejiwalle, bought through asset tokenization.",
+      perk_2_desc: "A playing zone in Pejiwalle, bought with the same escrow.",
       perk_3_title: "Adventure Stone Camp",
       perk_3_desc: "A third property. The numbers come later.",
       timeline_title: "Timeline to Expansion",
@@ -191,11 +193,11 @@ export const translations = {
       explore_btn: "En curso",
       sky: {
         title: "Sky Camp",
-        desc: "Una finca en San Luis Morete, Pérez Zeledón, de Carlet. El plan es tokenizarla en Stellar con un contrato inteligente y levantar un monto objetivo. La matemática viene después."
+        desc: "Una finca titulada en San Luis Morete, Pérez Zeledón, de Carlet. La fase 1 mete el título en un fideicomiso irrevocable y abre un depósito de USDC en Soroban. Todavía no hay token. La matemática viene después."
       },
       disc: {
         title: "Disc Golf",
-        desc: "Una propiedad en Pejiwalle, Pérez Zeledón, que se comprará con tokenización de activos para abrirla como zona de juego de disc golf."
+        desc: "Una propiedad en Pejiwalle, Pérez Zeledón, que se comprará con el mismo depósito y se abrirá como zona de disc golf. La matemática viene después."
       },
       stone: {
         title: "Adventure Stone Camp",
@@ -205,40 +207,42 @@ export const translations = {
     partners: {
       subtitle: "Socios",
       title: "Colombia",
-      sentence: "Construimos sueños."
+      sentence: "Construimos sueños.",
+      note: "El mismo depósito en USDC, envuelto en una fiducia mercantil. Construimos Sueños es la puerta local en El Valle: familias, notarios y el proceso agrario. El dueño de la tierra conserva el control. Cuando existe título, el reclamo del inversionista tiene tres salidas: subdividir, prestar contra el título nuevo, o vender una parte."
     },
     toolkit: {
-      subtitle: "Código abierto",
-      title_1: "Tico RWA",
-      title_2: "para Costa Rica",
-      lead: "Un kit abierto en Soroban para que un negocio costarricense tokenice un activo real con las reglas del regulador escritas en el código. La primera prueba es un piloto supervisado ante SUGEVAL.",
-      law: "La Ley 10961 ya pide que los proveedores de cripto se registren en SUGEF. Tokenizar tierra todavía no tiene marco. Este piloto es ese camino.",
-      asset_label: "Primer activo",
-      asset_title: "Lazy River",
-      asset_desc: "Unas 53 hectáreas sobre el Río Sierpe, más una finca en la fila: solar, ecoturismo, agricultura y un bosque protegido de forma permanente.",
-      pieces_label: "En el kit",
+      subtitle: "Fase 1",
+      title_1: "Fideicomiso,",
+      title_2: "no un token",
+      lead: "Una compra condicional en Stellar. La tierra entra a un fideicomiso local. Se junta USDC contra una fecha límite. La compra cierra, o cada dólar regresa. En la fase 1 no se vende un token.",
+      law: "Ante SUGEVAL esto es un experimento supervisado dentro de su prueba de tokenización, no una oferta pública bajo la Ley 7732. Si el trabajo parece un negocio de activos virtuales, la Ley 10961 (vigente desde el 19 de septiembre de 2026) pide un registro preventivo ante SUGEF. Ese registro no es una licencia para operar.",
+      asset_label: "Costa Rica",
+      asset_title: "Fideicomiso",
+      asset_desc: "El título entra a un fideicomiso irrevocable del Código de Comercio, a cargo de un notario. Morete, que ya tiene título, es la primera parcela para probar los rieles. El contrato se abre solo cuando el título ya está en el fideicomiso.",
+      pieces_label: "Las reglas del dinero",
       pieces: [
-        "Un token conforme: lista KYC, topes por inversionista, bloqueo del fundador, congelar y recuperar.",
-        "Un servidor SEP-8 que revisa cada transferencia contra esas reglas.",
-        "Reparto de utilidades cada trimestre, y vistas de solo lectura para inversionistas y para SUGEVAL.",
-        "El título de la tierra y la servidumbre de conservación, con huella en Stellar."
+        "Los inversionistas envían USDC. Hay una fecha límite, del orden de cuatro meses.",
+        "Si se llega a la meta, los fondos van al vendedor según el fideicomiso.",
+        "Si se vence el plazo, cada USDC regresa solo. Nadie decide.",
+        "Una disputa congela el contrato. Los tribunales locales deciden la tierra. La cadena solo mueve el dinero."
       ],
-      grants_label: "Solicitado, todavía no otorgado",
+      grants_label: "Capital",
       scf_name: "Stellar Community Fund",
-      scf_amount: "US$120,000",
+      scf_amount: "Hasta US$150,000",
       scf_unit: "en XLM",
-      scf_note: "Contratos, una auditoría independiente, los dos paneles, el trabajo legal con SUGEVAL y la guía en español e inglés.",
+      scf_note: "Build Award en cuatro tramos: 10% al aceptar, 20% en el MVP, 30% en testnet, 40% en mainnet. La ronda 46 cerró en noviembre de 2026. La siguiente es la que hay que entrar. El dinero construye el depósito en Soroban, el pase con el notario y la vista del inversionista.",
       sh_name: "Stronghold",
-      sh_amount: "US$50,000",
-      sh_unit: "en SHx",
-      sh_note: "Registro de pagos de reservas, cosechas y proveedores, repartos trimestrales, y una mirada a un puente con SINPE Móvil.",
-      time_label: "Seis meses",
+      sh_amount: "Socio",
+      sh_unit: "no es un fondo",
+      sh_note: "Stronghold no tiene un fondo como el Community Fund. La conversación es de pagos y rieles de cumplimiento, cuando el producto sea el depósito.",
+      time_label: "Cómo paga una ronda",
       steps: [
-        { when: "Meses 1–2", what: "Token y servidor SEP-8 en testnet. Propuesta de piloto presentada a SUGEVAL." },
-        { when: "Meses 3–4", what: "Contrato de reparto, paneles y una auditoría independiente." },
-        { when: "Meses 5–6", what: "Publicación en código abierto. Mainnet solo si SUGEVAL aprueba." }
+        { when: "Interés", what: "Un formulario en el Community Fund. Después llega la invitación a una ronda." },
+        { when: "Aceptación", what: "10% cuando se acepta el premio." },
+        { when: "MVP y testnet", what: "20% por el MVP. 30% cuando el depósito está en testnet, mapeado a los pasos del notario." },
+        { when: "Mainnet", what: "40% cuando el piloto está listo para mainnet y un regulador puede observarlo." }
       ],
-      who: "Karl Nielsen lidera desde la Zona Sur. Isaac construye en Stellar. Lic. Henry asesora, con un especialista en valores todavía por confirmar."
+      who: "El mismo contrato de Soroban viaja. Costa Rica es el camino supervisado. Colombia, más abajo, es donde los mismos rieles encuentran a muchas más familias."
     },
     roadmap: {
       trust_subtitle: "Confianza y Transparencia",
@@ -247,9 +251,9 @@ export const translations = {
       trust_desc: "Cada paquete está respaldado por activos tangibles y flujos de ingresos de nuestros socios locales. Paradise & Beyond transforma la tierra y la tradición en valor digital seguro.",
       whitepaper_btn: "Leer nuestro Whitepaper",
       perk_1_title: "Sky Camp",
-      perk_1_desc: "La finca de Carlet en San Luis Morete, para tokenizarla en Stellar.",
+      perk_1_desc: "La finca titulada de Carlet en San Luis Morete. Primero el fideicomiso, luego el depósito en USDC.",
       perk_2_title: "Disc Golf",
-      perk_2_desc: "Una zona de juego en Pejiwalle, comprada con tokenización de activos.",
+      perk_2_desc: "Una zona de juego en Pejiwalle, comprada con el mismo depósito.",
       perk_3_title: "Adventure Stone Camp",
       perk_3_desc: "Una tercera propiedad. Los números vienen después.",
       timeline_title: "Cronograma de Expansión",

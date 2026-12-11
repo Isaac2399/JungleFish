@@ -19,8 +19,11 @@ export const Partners = () => {
         <h2 className="text-4xl md:text-6xl font-display font-bold text-white mb-8 uppercase tracking-tighter">
           {t.partners.title}
         </h2>
-        <p className="text-2xl md:text-4xl font-light text-white/80">
+        <p className="text-2xl md:text-4xl font-light text-white/80 mb-8">
           {t.partners.sentence}
+        </p>
+        <p className="text-white/60 text-base md:text-lg leading-relaxed">
+          {t.partners.note}
         </p>
       </motion.div>
     </section>
