@@ -2,6 +2,7 @@
 import { Header } from '../components/Header';
 import { Hero } from '../components/Hero';
 import { CurrentReality } from '../components/CurrentReality';
+import { Toolkit } from '../components/Toolkit';
 import { StrongholdPartnership } from '../components/StrongholdPartnership';
 import { Roadmap } from '../components/Roadmap';
 import { Partners } from '../components/Partners';
@@ -16,6 +17,7 @@ export const LandingPage = () => {
       <main>
         <Hero />
         <CurrentReality />
+        <Toolkit />
         <StrongholdPartnership />
         <Roadmap />
         <Partners />

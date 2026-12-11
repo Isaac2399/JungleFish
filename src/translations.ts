@@ -39,6 +39,39 @@ export const translations = {
       title: "Colombia",
       sentence: "Construimos sueños."
     },
+    toolkit: {
+      subtitle: "Open source",
+      title_1: "Tico RWA",
+      title_2: "for Costa Rica",
+      lead: "An open Soroban toolkit so a Costa Rican business can tokenize a real asset with the regulator's rules written into the code. The first test is a supervised pilot proposed to SUGEVAL.",
+      law: "Law 10961 already asks crypto service providers to register with SUGEF. Tokenizing land still has no framework. This pilot is that path.",
+      asset_label: "First asset",
+      asset_title: "Lazy River",
+      asset_desc: "About 53 hectares on the Río Sierpe, plus a ridge farm: solar, ecotourism, agriculture, and a permanently protected forest.",
+      pieces_label: "In the toolkit",
+      pieces: [
+        "A compliant token: KYC list, investor caps, founder lock-ups, freeze and clawback.",
+        "A SEP-8 server that checks every transfer against those rules.",
+        "Quarterly profit payouts, plus read-only views for investors and for SUGEVAL.",
+        "The land title and the conservation easement, fingerprinted on Stellar."
+      ],
+      grants_label: "Asked for, not yet awarded",
+      scf_name: "Stellar Community Fund",
+      scf_amount: "US$120,000",
+      scf_unit: "in XLM",
+      scf_note: "Contracts, an independent audit, both dashboards, legal work with SUGEVAL, and the playbook in Spanish and English.",
+      sh_name: "Stronghold",
+      sh_amount: "US$50,000",
+      sh_unit: "in SHx",
+      sh_note: "Payment tracking for bookings, harvests and suppliers, quarterly payouts, and a look at a bridge to SINPE Móvil.",
+      time_label: "Six months",
+      steps: [
+        { when: "Months 1–2", what: "Token and SEP-8 server on testnet. Pilot proposal filed with SUGEVAL." },
+        { when: "Months 3–4", what: "Distribution contract, dashboards, and an independent audit." },
+        { when: "Months 5–6", what: "Open-source release. Mainnet only after SUGEVAL approves." }
+      ],
+      who: "Karl Nielsen leads from the Southern Zone. Isaac builds on Stellar. Lic. Henry advises, with a securities specialist still to confirm."
+    },
     roadmap: {
       trust_subtitle: "Trust & Transparency",
       trust_title_1: "Real World",
@@ -173,6 +206,39 @@ export const translations = {
       subtitle: "Socios",
       title: "Colombia",
       sentence: "Construimos sueños."
+    },
+    toolkit: {
+      subtitle: "Código abierto",
+      title_1: "Tico RWA",
+      title_2: "para Costa Rica",
+      lead: "Un kit abierto en Soroban para que un negocio costarricense tokenice un activo real con las reglas del regulador escritas en el código. La primera prueba es un piloto supervisado ante SUGEVAL.",
+      law: "La Ley 10961 ya pide que los proveedores de cripto se registren en SUGEF. Tokenizar tierra todavía no tiene marco. Este piloto es ese camino.",
+      asset_label: "Primer activo",
+      asset_title: "Lazy River",
+      asset_desc: "Unas 53 hectáreas sobre el Río Sierpe, más una finca en la fila: solar, ecoturismo, agricultura y un bosque protegido de forma permanente.",
+      pieces_label: "En el kit",
+      pieces: [
+        "Un token conforme: lista KYC, topes por inversionista, bloqueo del fundador, congelar y recuperar.",
+        "Un servidor SEP-8 que revisa cada transferencia contra esas reglas.",
+        "Reparto de utilidades cada trimestre, y vistas de solo lectura para inversionistas y para SUGEVAL.",
+        "El título de la tierra y la servidumbre de conservación, con huella en Stellar."
+      ],
+      grants_label: "Solicitado, todavía no otorgado",
+      scf_name: "Stellar Community Fund",
+      scf_amount: "US$120,000",
+      scf_unit: "en XLM",
+      scf_note: "Contratos, una auditoría independiente, los dos paneles, el trabajo legal con SUGEVAL y la guía en español e inglés.",
+      sh_name: "Stronghold",
+      sh_amount: "US$50,000",
+      sh_unit: "en SHx",
+      sh_note: "Registro de pagos de reservas, cosechas y proveedores, repartos trimestrales, y una mirada a un puente con SINPE Móvil.",
+      time_label: "Seis meses",
+      steps: [
+        { when: "Meses 1–2", what: "Token y servidor SEP-8 en testnet. Propuesta de piloto presentada a SUGEVAL." },
+        { when: "Meses 3–4", what: "Contrato de reparto, paneles y una auditoría independiente." },
+        { when: "Meses 5–6", what: "Publicación en código abierto. Mainnet solo si SUGEVAL aprueba." }
+      ],
+      who: "Karl Nielsen lidera desde la Zona Sur. Isaac construye en Stellar. Lic. Henry asesora, con un especialista en valores todavía por confirmar."
     },
     roadmap: {
       trust_subtitle: "Confianza y Transparencia",
